@@ -1,0 +1,36 @@
+{
+  "project": "Comparative Evolutionary Conservation Analysis of Human TP53",
+  "generated_utc": "2026-12-12T09:31:56.628458+00:00",
+  "reference": {
+    "species": "Homo sapiens",
+    "accession": "P04637",
+    "length_aa": 393
+  },
+  "planned_species_count": 10,
+  "validated_sequence_count": 10,
+  "validated_species": [
+    "Homo sapiens",
+    "Pan troglodytes",
+    "Macaca mulatta",
+    "Mus musculus",
+    "Rattus norvegicus",
+    "Canis lupus familiaris",
+    "Bos taurus",
+    "Gallus gallus",
+    "Xenopus tropicalis",
+    "Danio rerio"
+  ],
+  "missing_or_failed_species": [],
+  "chimpanzee_reference": "NCBI RefSeq XP_001172077.2; NCBI TP53 Gene ID 455214",
+  "alignment_length_with_gaps": 418,
+  "identity_method": "matches / columns with non-gap residues in both sequences",
+  "limitations": [
+    "Small predefined vertebrate panel; results depend on taxon selection.",
+    "Database annotations and accession versions can change.",
+    "Taxonomy and TP53 annotation checks are not a formal phylogenetic orthology analysis.",
+    "Alignment quality may be lower in rapidly evolving or intrinsically disordered regions.",
+    "Functional-region boundaries are approximate descriptive bins.",
+    "Conservation does not establish biochemical function, pathogenicity, or clinical utility.",
+    "No codon-level selection analysis, structural modelling, experimental validation, or independent orthology analysis was performed."
+  ]
+}

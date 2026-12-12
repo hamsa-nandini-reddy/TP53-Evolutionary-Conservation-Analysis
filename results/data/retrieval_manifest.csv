@@ -1,0 +1,11 @@
+requested_species,taxid,accession,organism,protein_name,gene_names,length_aa,entry_type,status
+Homo sapiens,9606,P04637,Homo sapiens,Cellular tumor antigen p53,TP53;P53,393,UniProtKB UniProtKB reviewed (Swiss-Prot),retrieved_validated
+Pan troglodytes,9598,XP_001172077.2,Pan troglodytes,XP_001172077.2 cellular tumor antigen p53 isoform X2 [Pan troglodytes],TP53 (NCBI Gene ID 455214 association),393,NCBI RefSeq,retrieved_validated
+Macaca mulatta,9544,E3U906,Macaca mulatta,Cellular tumor antigen p53,TP53,393,UniProtKB UniProtKB unreviewed (TrEMBL),retrieved_validated
+Mus musculus,10090,P02340,Mus musculus,Cellular tumor antigen p53,Tp53;P53;Trp53,390,UniProtKB UniProtKB reviewed (Swiss-Prot),retrieved_validated
+Rattus norvegicus,10116,P10361,Rattus norvegicus,Cellular tumor antigen p53,Tp53;P53,391,UniProtKB UniProtKB reviewed (Swiss-Prot),retrieved_validated
+Canis lupus familiaris,9615,A0A8I3Q4A6,Canis lupus familiaris,Cellular tumor antigen p53,TP53,381,UniProtKB UniProtKB unreviewed (TrEMBL),retrieved_validated
+Bos taurus,9913,F1SY23,Bos taurus,Cellular tumor antigen p53,TP53,386,UniProtKB UniProtKB unreviewed (TrEMBL),retrieved_validated
+Gallus gallus,9031,P10360,Gallus gallus,Cellular tumor antigen p53,TP53,367,UniProtKB UniProtKB reviewed (Swiss-Prot),retrieved_validated
+Xenopus tropicalis,8364,A0A8J0PCR4,Xenopus tropicalis,Cellular tumor antigen p53,tp53;lfs1;p53;Trp248;trp53;Xp53;Xrel3,362,UniProtKB UniProtKB unreviewed (TrEMBL),retrieved_validated
+Danio rerio,7955,A0ACM8R3A8,Danio rerio,Cellular tumor antigen p53,tp53;brp53;drp53;etID22686.5;fb40d06;p53;wu:fb40d06;zgc:111919,374,UniProtKB UniProtKB unreviewed (TrEMBL),retrieved_validated
